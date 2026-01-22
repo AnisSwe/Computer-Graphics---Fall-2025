@@ -1,0 +1,33 @@
+# depslib dependency file v1.0
+1767844604 source:c:\my downloads\aiub materials\opengl\test2\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	<cmath>
+	<cstdlib>
+	<string>
+	<stdlib.h>
+	<ctime>
+
+1426328128 c:\users\user\downloads\tex\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1426328128 c:\users\user\downloads\tex\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1767844604 source:c:\my downloads\aiub materials\opengl\computer graphics\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	<cmath>
+	<cstdlib>
+	<string>
+	<stdlib.h>
+	<ctime>
+
